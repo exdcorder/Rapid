@@ -1,0 +1,17 @@
+[
+  {
+    "id": "faisalabad-west-canal",
+    "label": "Branch #1",
+    "city": "Faisalabad",
+    "area": "West Canal Road",
+    "address": "West Canal Road, Near Faisal Valley / Qabla Clothing, Faisalabad",
+    "streetAddress": "West Canal Road, Near Faisal Valley / Qabla Clothing",
+    "region": "Punjab",
+    "country": "PK",
+    "hours": { "open": "12:00", "close": "03:30", "days": "every day" },
+    "services": ["Delivery", "Takeaway"],
+    "mapsLink": "https://maps.app.goo.gl/WGo3vnKcWYmTdfmK8",
+    "mapQuery": "Faisal Valley, West Canal Road, Faisalabad",
+    "mapTitle": "Map of West Canal Road near Faisal Valley, Faisalabad"
+  }
+]

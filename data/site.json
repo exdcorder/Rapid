@@ -1,0 +1,54 @@
+{
+  "name": "Rapid",
+  "url": "https://example.com",
+  "tagline": "Matlab Tu Rapid Nahi Khaiga?",
+  "locale": "en_PK",
+  "themeColor": "#9A2726",
+  "cuisine": [
+    "Fast Food",
+    "Fried Chicken",
+    "Burgers",
+    "Wraps"
+  ],
+  "contact": {
+    "whatsapp": "923477972443",
+    "phoneDisplay": "0347 7972443",
+    "whatsappGreeting": "Hi Rapid! Order karna hai 🍔",
+    "cityRequestText": "Rapid, sade shehar vich vi aao! Mera shehar: "
+  },
+  "social": {
+    "instagram": {
+      "url": "https://www.instagram.com/rapid.pk_/",
+      "handle": "@rapid.pk_"
+    }
+  },
+  "announcements": {
+    "speed": 70,
+    "highlight": "Faisalabad",
+    "lines": [
+      "Faisalabad ch entry mil gayi ae, baqi shehran da visa hale pending ae!",
+      "Filhal sirf Faisalabad ch, baqi shehran waleyo thora sabar rakho, tuhadi vi sunange!",
+      "Filhal sirf Faisalabad waleyan di qismat jaagi ae, baqi Punjab wait kare!"
+    ]
+  },
+  "seo": {
+    "ogImage": "/assets/img/og.jpg",
+    "ogTitle": "Rapid · Matlab Tu Rapid Nahi Khaiga?",
+    "ogDescription": "Crispy chicken burgers, wraps & Funky Fries. Delivery & takeaway, {hours}, {area}, {city}.",
+    "pages": {
+      "home": {
+        "title": "Rapid | Crispy Chicken Burgers, Wraps & Funky Fries · {area}, {city}",
+        "description": "Matlab Tu Rapid Nahi Khaiga? Crispy chicken burgers, wraps and loaded Funky Fries with Garlic, Chipotle or Nuclear sauce. Delivery & takeaway on {area}, {city}. Open {days}, {hours}. Order on WhatsApp."
+      },
+      "menu": {
+        "title": "Menu | Rapid · Crispy Chicken Burgers, Wraps & Funky Fries · {city}",
+        "description": "Rapid menu: Junkie and Fillet burgers, Wrap, Funky Fries, sides, drinks and dips with Garlic, Chipotle or Nuclear sauce. Order on WhatsApp for delivery or takeaway in {city}."
+      },
+      "locations": {
+        "title": "Locations | Rapid · {area}, {city}",
+        "description": "Find Rapid at {address}. Delivery and takeaway, open {days} {hours}."
+      }
+    },
+    "placeholders": "You can use {address}, {area}, {city}, {hours} and {days} in these texts. They are filled from the first branch in branches.json."
+  }
+}

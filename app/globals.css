@@ -15,9 +15,9 @@
   --wa-deep: #168a45;
   --muted: #5d5d5d;
 
-  --f-chunky: "Lilita One", "Arial Black", system-ui, sans-serif;
-  --f-cond: "Bebas Neue", "Arial Narrow", Impact, sans-serif;
-  --f-hand: "Gochi Hand", "Comic Sans MS", cursive;
+  --f-chunky: var(--font-lilita), "Lilita One", "Arial Black", system-ui, sans-serif;
+  --f-cond: var(--font-bebas), "Bebas Neue", "Arial Narrow", Impact, sans-serif;
+  --f-hand: var(--font-gochi), "Gochi Hand", "Comic Sans MS", cursive;
   --f-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   --radius: 18px;
@@ -207,7 +207,10 @@ a { color: inherit; }
   border-bottom: 3px solid var(--ink);
   overflow: hidden; white-space: nowrap;
   padding: 10px 0;
+  position: relative;
 }
+/* Invisible copy of one set of lines, only used to measure its width */
+.announce__measure { position: absolute; left: 0; top: 0; visibility: hidden; pointer-events: none; }
 .announce__track {
   display: flex; width: max-content;
   animation: marquee var(--marquee-dur, 40s) linear infinite;

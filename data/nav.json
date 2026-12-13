@@ -1,0 +1,7 @@
+{
+  "main": [
+    { "label": "Home", "href": "/" },
+    { "label": "Menu", "href": "/menu/" },
+    { "label": "Locations", "href": "/locations/" }
+  ]
+}
