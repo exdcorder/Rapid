@@ -38,7 +38,9 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${lilita.variable} ${bebas.variable} ${gochi.variable}`}>
-      <body>
+      {/* Browser extensions (e.g. Grammarly) add attributes to <body> before React loads.
+          This only ignores attribute differences on <body> itself, not on anything inside it. */}
+      <body suppressHydrationWarning>
         <SvgSprite />
         <a className="skip" href="#content">
           Skip to content
