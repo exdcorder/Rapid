@@ -42,4 +42,14 @@ npm install       # first time
 npm run dev       # local preview with live reload: http://localhost:3000
 npm run build     # static site -> out/
 npm start         # preview the built out/ folder
+npm run deploy    # build + upload to Cloudflare Pages
 ```
+
+## Deploying to Cloudflare
+
+`npm run deploy` builds the site and uploads `out/` with Wrangler (Cloudflare's tool, installed in this project).
+
+- **First time:** run `npx wrangler login`. A browser window opens and you sign in to your Cloudflare account. If Wrangler asks to create the project `rapid-website`, say yes.
+- The site goes live at `https://rapid-website.pages.dev` (Cloudflare may add a suffix if that name is taken; it prints the real address).
+- Put the final address (or your own domain, added under *Workers & Pages → rapid-website → Custom domains* in the Cloudflare dashboard) in `url` in `data/site.json`, then deploy again.
+- Every later change: edit, then `npm run deploy`.
