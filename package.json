@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "npx serve out",
     "typecheck": "tsc --noEmit",
-    "deploy": "next build && wrangler pages deploy out --project-name rapid-website --branch main"
+    "deploy": "next build && wrangler deploy"
   },
   "dependencies": {
     "next": "^16.5.1",

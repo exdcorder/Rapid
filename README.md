@@ -22,7 +22,7 @@ Rules (JSON has no comments, so they're written down here):
 - **SEO text** in `site.json` can contain `{address}`, `{area}`, `{city}`, `{hours}` and `{days}`. These are filled from the first branch.
 - **Meal deal**: set `meal.description` (e.g. `"Fries + Drink"`) once confirmed; it shows in the builder and the WhatsApp message.
 - An item's `id` must stay unique. Customers' saved carts use it.
-- ⚠️ **`site.url` is still `https://example.com`.** Set the real domain before going live. Canonical links, the sitemap and preview images use it.
+- **`site.url`** is the live address. Canonical links, the sitemap and preview images use it, so change it whenever the domain changes.
 
 ## Code layout
 
@@ -47,9 +47,10 @@ npm run deploy    # build + upload to Cloudflare Pages
 
 ## Deploying to Cloudflare
 
-`npm run deploy` builds the site and uploads `out/` with Wrangler (Cloudflare's tool, installed in this project).
+Live at **https://rapid-website.rapid-website.workers.dev**
 
-- **First time:** run `npx wrangler login`. A browser window opens and you sign in to your Cloudflare account. If Wrangler asks to create the project `rapid-website`, say yes.
-- The site goes live at `https://rapid-website.pages.dev` (Cloudflare may add a suffix if that name is taken; it prints the real address).
-- Put the final address (or your own domain, added under *Workers & Pages → rapid-website → Custom domains* in the Cloudflare dashboard) in `url` in `data/site.json`, then deploy again.
-- Every later change: edit, then `npm run deploy`.
+`npm run deploy` builds the site and uploads `out/` to Cloudflare Workers (static assets) using Wrangler. Settings are in `wrangler.jsonc`.
+
+- Every change: edit, then `npm run deploy`. It's live in a few seconds.
+- On a new computer, run `npx wrangler login` once first.
+- **Own domain:** in the Cloudflare dashboard go to *Workers & Pages → rapid-website → Settings → Domains & Routes → Add custom domain*. Then put that domain in `url` in `data/site.json` and deploy again.

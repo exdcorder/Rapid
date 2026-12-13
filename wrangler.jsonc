@@ -1,0 +1,12 @@
+// Cloudflare deploy settings. `npm run deploy` builds the site and uploads out/.
+{
+  "name": "rapid-website",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./out",
+    // /menu -> /menu/ (matches the site's trailing-slash URLs)
+    "html_handling": "auto-trailing-slash",
+    // Unknown URLs show the site's 404 page
+    "not_found_handling": "404-page"
+  }
+}
