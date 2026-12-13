@@ -42,7 +42,7 @@ npm install       # first time
 npm run dev       # local preview with live reload: http://localhost:3000
 npm run build     # static site -> out/
 npm start         # preview the built out/ folder
-npm run deploy    # build + upload to Cloudflare Pages
+npm run deploy    # build + upload to Cloudflare
 ```
 
 ## Deploying to Cloudflare
